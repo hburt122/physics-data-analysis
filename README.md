@@ -15,7 +15,6 @@ Analysis of current vs. frequency and current vs. capacitance in an LRC series c
 - Uncertainty propagation
 - Verification of theoretical relationships (bandwidth = gamma)
 
-**My Role:** I was responsible for the Python coding, curve fitting, error analysis, and interpretation of the resonance curves. Data collection was collaborative.
 
 ---
 
@@ -30,7 +29,6 @@ Atomic spectroscopy analysis of the Balmer series for hydrogen and deuterium. Co
 - Calculation of Rydberg constants (R_H and R_D)
 - Identification of sodium spectral series
 
-**My Role:** I wrote the calibration and fitting code, performed the uncertainty analysis, and wrote the final summary sections. Data collection was collaborative.
 
 ---
 
